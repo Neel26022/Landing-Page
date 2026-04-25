@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="left">
+            <h2>Hello</h2>
+        </div>
+        <div class="right">
+            <div class="first">
+
+                <ul>
+                    <li>Features</li>
+                    <li>Use Case</li>
+                    <li>Priceing</li>
+                </ul>
+            </div>
+            <div class="second">
+                <button>Get started free</button>
+            </div>
+            <i class="fa-solid fa-bars" id="menu" onclick="toggleMenu()"></i>
+        </div>
+
+
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <i class="fa-solid fa-xmark close-btn" onclick="toggleMenu()"></i>
+
+        <ul>
+            <li>Features</li>
+            <li>Use Case</li>
+            <li>Pricing</li>
+        </ul>
+    </div>
+    <section class="hero">
+        <div class="title">
+            <span>Smart Replies,</span>
+            <span>Supercharged</span>
+        </div>
+        <div class="description">
+            <p>
+                Boost your productivity with
+                <span class="highlight">intelligent canned responses</span>.
+                Save time, reply faster, and stay consistent across all platforms.
+            </p>
+        </div>
+        <div class="email-box">
+            <input type="email" placeholder="Enter your email" />
+            <a>Get Started Free</a>
+        </div>
+        <div class="video">
+            <div class="image-container">
+                <img src="https://static.wixstatic.com/media/57832e_4e94d36f2a0342b3a4b534d1ebc9bd0e~mv2.png"
+                    alt="Demo Image">
+
+                <!-- Play Button -->
+                <div class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="logos-section">
+        <p class="logos-text">Trusted by teams worldwide</p>
+
+        <div class="slider">
+            <div class="slide-track">
+                <img src="logos.webp" alt="logos">
+                <img src="logos.webp" alt="logos"> <!-- duplicate for smooth loop -->
+            </div>
+        </div>
+    </section>
+    <div class="text">
+        <span>Put your workflow</span>
+        <span>on autopilot</span>
+    </div>
+    <section class="feature-section">
+
+        <!-- Left Side -->
+        <div class="feature-left">
+            <div class="step">
+                <span class="circle">1</span>
+                <div>
+                    <h4>Install the Tool</h4>
+                    <p>Install our extension or desktop app and get started in seconds.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <span class="circle">2</span>
+                <div>
+                    <h4>Create Smart Responses</h4>
+                    <p>Build reusable templates with variables like name, email, or company.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <span class="circle">3</span>
+                <div>
+                    <h4>Use Shortcut</h4>
+                    <p>Type a keyword and instantly insert your saved response anywhere.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <span class="circle">4</span>
+                <div>
+                    <h4>Customize Easily</h4>
+                    <p>Edit responses before sending to keep them personal and relevant.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side -->
+        <div class="feature-right">
+            <img src="steps.webp" alt="feature image">
+        </div>
+
+    </section>
+
+    <div class="text">
+        <span>Your clipboard got</span>
+        <span>a lot smater</span>
+    </div>
+
+    <section class="features">
+        <div class="card">
+            <div class="icon">
+                <!-- Document / template icon -->
+                <svg viewBox="0 0 24 24">
+                    <rect x="4" y="3" width="16" height="18" rx="2" />
+                    <line x1="8" y1="8" x2="16" y2="8" />
+                    <line x1="8" y1="12" x2="16" y2="12" />
+                    <line x1="8" y1="16" x2="13" y2="16" />
+                </svg>
+            </div>
+            <h3>Create powerful templates</h3>
+            <p>Reusable snippets and dynamic templates made easy.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <!-- Search icon -->
+                <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7" />
+                    <line x1="16.5" y1="16.5" x2="21" y2="21" />
+                </svg>
+            </div>
+            <h3>Quickly search your content</h3>
+            <p>Find saved responses instantly with shortcuts.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <!-- Share/team icon -->
+                <svg viewBox="0 0 24 24">
+                    <circle cx="6" cy="12" r="3" />
+                    <circle cx="18" cy="6" r="3" />
+                    <circle cx="18" cy="18" r="3" />
+                    <line x1="8.5" y1="10.5" x2="15.5" y2="7.5" />
+                    <line x1="8.5" y1="13.5" x2="15.5" y2="16.5" />
+                </svg>
+            </div>
+            <h3>Organize & share with your team</h3>
+            <p>Collaborate and keep responses consistent.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <!-- Devices icon -->
+                <svg viewBox="0 0 24 24">
+                    <rect x="3" y="6" width="12" height="10" rx="2" />
+                    <rect x="17" y="8" width="4" height="8" rx="1" />
+                </svg>
+            </div>
+            <h3>It works where you do</h3>
+            <p>Works across tools and websites you already use.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <!-- Translate icon -->
+                <svg viewBox="0 0 24 24">
+                    <path d="M4 5h10" />
+                    <path d="M9 5c0 6-4 9-4 9" />
+                    <path d="M14 14l4 5" />
+                    <path d="M18 14l-4 5" />
+                </svg>
+            </div>
+            <h3>Translate into many languages</h3>
+            <p>Quickly translate and reuse content anytime.</p>
+        </div>
+    </section>
+    <section class="cta-wave">
+
+        <div class="wave">
+            <svg viewBox="0 0 1440 200" preserveAspectRatio="none">
+                <path d="M0,100 C300,180 1100,0 1440,100 L1440,0 L0,0 Z"></path>
+            </svg>
+        </div>
+
+        <div class="cta-content">
+            <h2>Get started <span>it's free 👍</span></h2>
+
+            <p class="subtitle">
+                Enter your email below to download and start using it instantly.
+            </p>
+
+            <div class="email-box">
+                <input type="email" placeholder="Enter your email" />
+                <a>Get Started Free</a>
+            </div>
+
+            <p class="small-text">For Windows, Mac and Web Browsers</p>
+        </div>
+        <div class="models">
+            <div class="model">
+                <p>"We’re saving hours every week with this tool. Super helpful."</p>
+                <div class="user">
+                    <img src="https://i.pravatar.cc/40?img=1">
+                    <div>
+                        <strong>Alex Burlingame</strong>
+                        <span>Customer Success Manager</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="model">
+                <p>"I’ve used this for years. Highly recommended to everyone."</p>
+                <div class="user">
+                    <img src="https://i.pravatar.cc/40?img=2">
+                    <div>
+                        <strong>Dale Beaumont</strong>
+                        <span>CEO</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="model">
+                <p>"Speeds up repetitive work and keeps everything consistent."</p>
+                <div class="user">
+                    <img src="https://i.pravatar.cc/40?img=3">
+                    <div>
+                        <strong>Jac Engels</strong>
+                        <span>Founder</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#" class="link">See our customers success stories</a>
+
+    </section>
+    <section class="faq">
+        <h2>FAQ</h2>
+
+        <div class="faq-container">
+            <div class="faq-column">
+                <div class="faq-item">How much does it cost?</div>
+                <div class="faq-item">Does it really work anywhere?</div>
+                <div class="faq-item">How does it differ from other tools?</div>
+            </div>
+
+            <div class="faq-column">
+                <div class="faq-item">How does it work?</div>
+                <div class="faq-item">Can I try it for free?</div>
+                <div class="faq-item">Is there a subscription?</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- LOGO / INFO -->
+            <div class="footer-col">
+                <h3 class="logo">Hello</h3>
+                <p>Smart replies made simple.</p>
+                <p class="email">support@hello.com</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Download our apps</h4>
+                <ul>
+                    <li>Windows</li>
+                    <li>Mac</li>
+                    <li>Chrome extension</li>
+                    <li>Firefox extension</li>
+                    <li>Web app</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li>Use Cases</li>
+                    <li>Features</li>
+                    <li>Pricing</li>
+                    <li>Help</li>
+                    <li>Contact</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>How we compare</h4>
+                <ul>
+                    <li>Canned responses for Gmail</li>
+                    <li>Canned responses for Zendesk</li>
+                    <li>Canned responses for Twitter</li>
+                    <li>Canned responses for LinkedIn</li>
+                </ul>
+                <a href="#" class="more">Show more comparisons</a>
+            </div>
+
+            <p class="name">@ Copyright By Neel</p>
+
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            let menu = document.getElementById("mobileMenu");
+
+            menu.classList.toggle("active");
+            document.body.classList.toggle("no-scroll");
+        }
+    </script>
+</body>
+
+</html>
